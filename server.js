@@ -13,6 +13,6 @@ app.use(jsonServer.bodyParser);
 app.use(auth);
 app.use(router);
 const PORT = 3000;
-app.listen(PORT, () => {
+app.listen(PORT,"0.0.0.0", () => {
   console.log(`JSON SERVER with Auth is running on port ${PORT}`);
 });
